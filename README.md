@@ -4,7 +4,7 @@ it also keeps track of how many times each link was clicked.
 
 
 
-# #Tools used and why:
+## Tools used and why:
 FastAPI — builds the API. This is what lets you send requests and get responses back. 
 OpenTelemetry — watches what your app is doing behind the scenes. Every time someone hits an endpoint, it prints a trace in your terminal showing exactly what ran. 
 Prometheus — counts things. It keeps track of how many links were created, how many times each link was clicked, and makes that data available at /metrics. 
